@@ -1,0 +1,28 @@
+----------------------------------------------
+Problemática:
+"El usuario quiere saber cual es el área de un cícrulo teniendo el radio"
+----------------------------------------------
+
+----------------------------------------------
+Algoritmo:
+1. Solicitar al usuaio que ingrese el radio del círculo.
+2. Calcular el área del círculo utilizando la fórmula area = pi * radio cuadrado.
+3. Mostrar al usuario el área calculada.
+----------------------------------------------
+
+----------------------------------------------
+Pseudocódigo:
+
+Inicio
+    · Paso 1: Solicitar al usuaio que ingrese el radio del círculo.
+    Mostrar mensaje: "Por favor, ingrese el radio del cícrulo: "
+    Leer el dato ingresado y asignarlo a variable radio de tipo flotante.
+
+    · Paso 2: Calcular el area del círculo utilizando la fórmula area = pi * radio cuadrado.
+    Definir y asignar a la variable área el resultado de pi * radio cuadrado.
+
+    · Paso 3: Mostrar al usuario el área calculada.
+    Mostrar mensaje: "El área con radio ", radio, "del cìrculo es: ", area
+
+Fin
+----------------------------------------------
